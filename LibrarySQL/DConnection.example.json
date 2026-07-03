@@ -1,0 +1,5 @@
+{
+  "ConnectionStrings": {
+    "DefaultConnection": "Server=localhost;Database=ExpenseTrackerDB;Uid=root;Pwd=sifreni_buraya_yaz;"
+  }
+}
